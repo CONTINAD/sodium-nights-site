@@ -1,0 +1,1 @@
+export{t as Local}from"./local-DgvuPm6W.js";
