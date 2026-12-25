@@ -1,0 +1,1 @@
+export{t as Local}from"./local-Bg1Tt_WP.js";
