@@ -1,0 +1,1 @@
+export{t as Local}from"./local-Dog_Gk57.js";
